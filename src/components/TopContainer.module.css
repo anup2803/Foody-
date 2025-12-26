@@ -1,0 +1,19 @@
+.TopContainer{
+    
+    display: flex;
+    justify-content: space-between;
+    min-height: 140px;
+    padding: 16px;
+    align-items: center;
+}
+
+.search input{
+    background-color: transparent;
+    border: 1px solid red;
+    color: white;
+    border-radius: 10px;
+    height: 40px;
+    font-size: 16px;
+    padding: 0 10px;
+
+}

@@ -1,0 +1,33 @@
+.button{
+    background-color: #ff4343;
+    border-radius: 5px;
+    padding: 6px 12px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.FilterContainer{
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    padding-bottom: 40px;
+    
+}
+
+.selected {
+  background-color: green;
+  color: white;
+}
+
+
+@media (0 < width <600px){
+    .FilterContainer{
+            flex-wrap: wrap;
+    justify-content: center;
+    }
+
+      .button {
+    width: 100%;
+  }
+}

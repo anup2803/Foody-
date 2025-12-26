@@ -1,0 +1,6 @@
+.FoodContainer{
+    background-image: url("images/bg.png");
+    height: 100%;
+    background-size: cover;
+    width: 100%;
+}

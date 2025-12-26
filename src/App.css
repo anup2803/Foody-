@@ -1,0 +1,18 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    
+}
+
+body{
+    background-color:#323334 ;
+    color: white;
+    min-height: 100vh;
+}
+
+.main{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
